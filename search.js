@@ -634,6 +634,7 @@ const SearchEngine = {
 
         const processedData = [];
 
+        // this is not used why is this here
         const arrayPassLength = (input) => {
             if (Array.isArray(input)) {
                 return !(input.some((item) => lengthFilter(item.length)));
@@ -646,7 +647,11 @@ const SearchEngine = {
             if (!filterFn) return true;
 
             if (Array.isArray(input)) {
-                return input.some((item) => filterFn(item.length));
+                let totalQuesLength = 0;
+                for (let i = 0; i < input.length; i++) {
+                    totalQuesLength += input[i].length;
+                }
+                return filterFn(totalQuesLength);
             }
 
             return filterFn(input.length);
