@@ -97,6 +97,11 @@ window.addEventListener("DOMContentLoaded", async () => {
         checkHighlight.dispatchEvent(new Event("change"));
     }
 
+    if (urlParams.has("auto-and")) {
+        checkAutoAND.checked = true;
+        checkAutoAND.dispatchEvent(new Event("change"));
+    }
+
     // check ?q= permalink
     const initialQuery = urlParams.get("q");
     if (initialQuery) {
