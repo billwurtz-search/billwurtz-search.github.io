@@ -11410,5 +11410,1019 @@
         "date": "11.25.26 6:06 pm",
         "ques": "are you cool",
         "answ": "i'll see what i can do"
+    },
+    {
+        "info": {"ts": "202611251833"},
+        "date": "11.25.26 6:33 pm",
+        "ques": "if something's replaceable does that mean it has no worth?",
+        "answ": "no"
+    },
+    {
+        "info": {"ts": "202611251922"},
+        "date": "11.25.26 7:22 pm",
+        "ques": "favorite sweet treat?",
+        "answ": "[not a sponsor]"
+    },
+    {
+        "info": {"ts": "202611252046"},
+        "date": "11.25.26 8:46 pm",
+        "ques": "What are the ABCs of Love?",
+        "answ": "sounds like a book or a song"
+    },
+    {
+        "info": {"ts": "202611252111"},
+        "date": "11.25.26 9:11 pm",
+        "ques": "Should I steal all of Stacy's Rubik's cubes",
+        "answ": "no"
+    },
+    {
+        "info": {"ts": "202611252338"},
+        "date": "11.25.26 11:38 pm",
+        "ques": "bill i really like your music and i would like it if you made more of it thank you",
+        "answ": "be careful what you wish for"
+    },
+    {
+        "info": {"ts": "202611260210"},
+        "date": "11.26.26 2:10 am",
+        "ques": "i have come up with the idea to jet lag myself before the flight. that way when i arrive my body is already adjusted to the new time zone. i call it prelagging what do you think of this?",
+        "answ": "i'd wait to announce, until you've tried it and can be sure it works"
+    },
+    {
+        "info": {"ts": "202611260212"},
+        "date": "11.26.26 2:12 am",
+        "ques": "thoughts on newton's second law of motion?",
+        "answ": "seems pretty chill"
+    },
+    {
+        "info": {"ts": "202611260241"},
+        "date": "11.26.26 2:41 am",
+        "ques": "does the answer to 5+6 change depending on the temperature outside?",
+        "answ": "no"
+    },
+    {
+        "info": {"ts": "202611260428"},
+        "date": "11.26.26 4:28 am",
+        "ques": "what happens if i go into the infinty bus",
+        "answ": "you realize you already were there, then as soon as you step out you realize you never went in there"
+    },
+    {
+        "info": {"ts": "202611260507"},
+        "date": "11.26.26 5:07 am",
+        "ques": "do you happen to remember what synth you played the solo in la de da with? if not the patch? it sounded like a sawtooth wave with a low pass filter to me, but after fiddling around with it for a bit but i hardly got any close to it. best regards love ur music",
+        "answ": "i made that one myself"
+    },
+    {
+        "info": {"ts": "202611260631"},
+        "date": "11.26.26 6:31 am",
+        "ques": "help i cant stop writing choruses",
+        "answ": "that sounds like fun. you could make some kind of bouquet"
+    },
+    {
+        "info": {"ts": "202611260727"},
+        "date": "11.26.26 7:27 am",
+        "ques": "What went through your mind when you wrote \"in the future\"?",
+        "answ": "how the song goes so far, how the song could go from that point forward, (these are standard songwriting techniques for me) also freshmonitoring which is just monitoring myself like keeping track of when i need to step away and wait to hear it fresh again, which is when 99% of all the good ideas come around"
+    },
+    {
+        "info": {"ts": "202611261103"},
+        "date": "11.26.26 11:03 am",
+        "ques": "If you could walk 500 miles would you walk 500 more",
+        "answ": "thank you for referencing that song here"
+    },
+    {
+        "info": {"ts": "202611261150"},
+        "date": "11.26.26 11:50 am",
+        "ques": "making music with lyrics is weird because you have to figure out what to write lyrics about and also make music and then you have to marry those two things together. but what if i'm afraid of commitment? what are your thoughts on this",
+        "answ": "how about letting them jam out together for a number of years first"
+    },
+    {
+        "info": {"ts": "202611261241"},
+        "date": "11.26.26 12:41 pm",
+        "ques": "If you were a tarot deck and I asked you, \"What will my biggest challenge be one year after starting my YouTube channel,\" what would your answer be?",
+        "answ": "i am not a tarot deck"
+    },
+    {
+        "info": {"ts": "202611261307"},
+        "date": "11.26.26 1:07 pm",
+        "ques": "i've been really getting into C++. i enjoy writing and thinking in this language but i have a nagging voice in my head telling me it's a waste of time to learn this in the age of AI since agents are so good at writing code that writing code by hand might become obsolete. do you have wisdom to share regarding this problem?",
+        "answ": "your passions will lead you to your best and most fruitful work"
+    },
+    {
+        "info": {"ts": "202611261411"},
+        "date": "11.26.26 2:11 pm",
+        "ques": "I like doing narrations but I can't stand video creation. I used some software to make a video with very limited effort on my part, and I am greatly enjoying narrating it. Do you think I'm making trash?",
+        "answ": "there's no limit to the amount of ways trash and non-trash can be made"
+    },
+    {
+        "info": {"ts": "202611261413"},
+        "date": "11.26.26 2:13 pm",
+        "ques": "Do you like thanksgiving? If so, what's your favorite part about it",
+        "answ": "almost everyone does something they don't normally do"
+    },
+    {
+        "info": {"ts": "202611261451"},
+        "date": "11.26.26 2:51 pm",
+        "ques": "Describe your favorite video that you have ever made without telling me the title",
+        "answ": "i would prefer to make a new one to be my favorite"
+    },
+    {
+        "info": {"ts": "202611261559"},
+        "date": "11.26.26 3:59 pm",
+        "ques": "what is your favorite section of the year",
+        "answ": "each one as it arrives again, anew"
+    },
+    {
+        "info": {"ts": "202611262135"},
+        "date": "11.26.26 9:35 pm",
+        "ques": "will you ever go on tour? or is that off brand?",
+        "answ": "i learn how to do things very slowly, and not always at the same time as learning to do other things"
+    },
+    {
+        "info": {"ts": "202611262153"},
+        "date": "11.26.26 9:53 pm",
+        "ques": "i keep forgetting that things are going to be okay, how do i manage to remember",
+        "answ": "how about a halloween costume of things being ok"
+    },
+    {
+        "info": {"ts": "202611262157"},
+        "date": "11.26.26 9:57 pm",
+        "ques": "Do you have a \"signature sound\" that you try to capture in your music or do you just try stuff?",
+        "answ": "typically what you wanna do is try to sound as different as you can because the natural forces of you just doing what you like may always push you toward some of the same directions. so to remedy that it's important to always get out and explore"
+    },
+    {
+        "info": {"ts": "202611262206"},
+        "date": "11.26.26 10:06 pm",
+        "ques": "when i try to make little songs based on my intuition i always end up feeling like they don't sound very interesting. but if i don't, i think sounds bad. is this an issue of skill or something else?",
+        "answ": "no one can control when things go well. i was gonna say you have to believe it can, but it actually sometimes happens just when you're ready to give up"
+    },
+    {
+        "info": {"ts": "202611262247"},
+        "date": "11.26.26 10:47 pm",
+        "ques": "what do you do when the feelings are too big to externalise",
+        "answ": "over time they will be expressed"
+    },
+    {
+        "info": {"ts": "202611262346"},
+        "date": "11.26.26 11:46 pm",
+        "ques": "Should we give numbers new names?",
+        "answ": "if you make up some new names, they might not stick unless you really needed them. chances are you probably already have names for the numbers that you've been using for a long time"
+    },
+    {
+        "info": {"ts": "202611270026"},
+        "date": "11.27.26 12:26 am",
+        "ques": "can you add a feature where I can like certain questions? some of these are just so good that I feel it's wrong not to quantify the goodness",
+        "answ": "some things are better left to the imagination"
+    },
+    {
+        "info": {"ts": "202611270028"},
+        "date": "11.27.26 12:28 am",
+        "ques": "how many pretzels can i eat before i am 1% pretzel",
+        "answ": "that all depends on the size of each pretzel compared to you"
+    },
+    {
+        "info": {"ts": "202611270029"},
+        "date": "11.27.26 12:29 am",
+        "ques": "Thoughts on cats?",
+        "answ": "improbable, but not impossible"
+    },
+    {
+        "info": {"ts": "202611270113"},
+        "date": "11.27.26 1:13 am",
+        "ques": "are there any colors you like less than the others?",
+        "answ": "how about putrid"
+    },
+    {
+        "info": {"ts": "202611270122"},
+        "date": "11.27.26 1:22 am",
+        "ques": "'tis it now the season?",
+        "answ": "every season is a season. i don't know if that helps"
+    },
+    {
+        "info": {"ts": "202611270230"},
+        "date": "11.27.26 2:30 am",
+        "ques": "Do you ever have dreams that are so intense they affect the rest of your day after you wake up?",
+        "answ": "sure"
+    },
+    {
+        "info": {"ts": "202611270243"},
+        "date": "11.27.26 2:43 am",
+        "ques": "what is a tidbit about a previous song or video that you havent told us before",
+        "answ": "some of them are good and bad at the same time"
+    },
+    {
+        "info": {"ts": "202611270247"},
+        "date": "11.27.26 2:47 am",
+        "ques": "Is there truth, and is love real?",
+        "answ": "none of those words can exactly tell the whole picture perfectly. however, words can still express things of immense complexity if we use a little imagination"
+    },
+    {
+        "info": {"ts": "202611270300"},
+        "date": "11.27.26 3:00 am",
+        "ques": "what is your favorite jazz song ever? when and how did you decide that jazz was going to be what you focused on or when you fell in love with it?",
+        "answ": "i don't think of it that way at all"
+    },
+    {
+        "info": {"ts": "202611270528"},
+        "date": "11.27.26 5:28 am",
+        "ques": "they say a picture speaks a thousand words, but what is the minimum amount of words a picture can speak?",
+        "answ": "you can get it down to 1 if you already have a fixed number of images and it's already been decided what word they represent"
+    },
+    {
+        "info": {"ts": "202611270550"},
+        "date": "11.27.26 5:50 am",
+        "ques": "why is the universe so big",
+        "answ": "why are you so small"
+    },
+    {
+        "info": {"ts": "202611270642"},
+        "date": "11.27.26 6:42 am",
+        "ques": "I have an interpretation on the infinity bus. They're ocd intrusive thoughts... trying to go on the bus and riding it (engaging and trying to solve the thoughts) is tempting with ocd but it will just worsen everything. the real way to get out of it is to not engage with the thoughts at all... so saying \"goodbye\" right as the bus (intrusive thought) appears and not being fooled by it is the way to go to defeat ocd. And too many appear if you try to hide from them in the basement. I really like this interpretation, do you?",
+        "answ": "yes that is pretty good"
+    },
+    {
+        "info": {"ts": "202611270947"},
+        "date": "11.27.26 9:47 am",
+        "ques": "in the corner store its a corner of a brand new world",
+        "answ": "thank you for referencing that line"
+    },
+    {
+        "info": {"ts": "202611270955"},
+        "date": "11.27.26 9:55 am",
+        "ques": "am i doing something wrong",
+        "answ": "there are some things which you'll discover better ways of doing, which will be a lot of fun actually"
+    },
+    {
+        "info": {"ts": "202611271104"},
+        "date": "11.27.26 11:04 am",
+        "ques": "have you ever wanted to direct a movie franchise?",
+        "answ": "let's be honest, it would probably be my own franchise"
+    },
+    {
+        "info": {"ts": "202611271211"},
+        "date": "11.27.26 12:11 pm",
+        "ques": "Have you ever woke up sucking a lemon",
+        "answ": "no, but that lyric does have a very 'plausible' sound to it doesnt it"
+    },
+    {
+        "info": {"ts": "202611271229"},
+        "date": "11.27.26 12:29 pm",
+        "ques": "you ever wear a really spiky hat?",
+        "answ": "at some point surely"
+    },
+    {
+        "info": {"ts": "202611271244"},
+        "date": "11.27.26 12:44 pm",
+        "ques": "thoughts on water bottles?",
+        "answ": "what an iconic object"
+    },
+    {
+        "info": {"ts": "202611271350"},
+        "date": "11.27.26 1:50 pm",
+        "ques": "what's the weirdest thing that happened to you that made you who you are?",
+        "answ": "was born"
+    },
+    {
+        "info": {"ts": "202611271515"},
+        "date": "11.27.26 3:15 pm",
+        "ques": "do any of the upcoming videos have putrid colors",
+        "answ": "occasionally"
+    },
+    {
+        "info": {"ts": "202611271533"},
+        "date": "11.27.26 3:33 pm",
+        "ques": "where is the best place to laugh. or cry",
+        "answ": "you never know until you're right there"
+    },
+    {
+        "info": {"ts": "202611271626"},
+        "date": "11.27.26 4:26 pm",
+        "ques": "when you write lyrics, do you start with a specific story in mind, or do you just follow one random thought to the next until a story shows up on its own?",
+        "answ": "music helps"
+    },
+    {
+        "info": {"ts": "202611271628"},
+        "date": "11.27.26 4:28 pm",
+        "ques": "were all the other planned videos after \"hi\" also written during 2023 or do they span across years of work?",
+        "answ": "most of them were written in late 2022"
+    },
+    {
+        "info": {"ts": "202611271733"},
+        "date": "11.27.26 5:33 pm",
+        "ques": "i know they don't sell tickets to that, but if they DID sell tickets to that, would you buy tickets to that? i would buy tickets to that. \"that\" being the concert shelby and the other one wrote, in case you were wondering",
+        "answ": "you can already see it the way it happens in the video, so you don't need tickets to see it that way. but in the sense that you are imagining it as a metaphor for something else, then the burden is on you to come up with what that is. as they say, \"this must be why we're hiding in the basement\""
+    },
+    {
+        "info": {"ts": "202611271740"},
+        "date": "11.27.26 5:40 pm",
+        "ques": "what does shelby's paper say? i can't really tell, and His Hand is covering part of it in 1 Scene",
+        "answ": "there are other scenes where both sides can be fully seen, ubobstructed"
+    },
+    {
+        "info": {"ts": "202611271819"},
+        "date": "11.27.26 6:19 pm",
+        "ques": "if you have to change one word into a letter, what would it be and why",
+        "answ": "the most useful one that comes to mind is 'you' to 'u'"
+    },
+    {
+        "info": {"ts": "202611272004", "hl": true},
+        "date": "11.27.26 8:04 pm",
+        "ques": "Idk where my question went but I asked one?",
+        "answ": "was it <a href=\"https://billwurtz.com/questions/q.php?date=202611150932\" target=\"_blank\">this one</a>"
+    },
+    {
+        "info": {"ts": "202611272104"},
+        "date": "11.27.26 9:04 pm",
+        "ques": "I can't formulate a question around this but you're enigmatic which is kinda cool but also frustrating for the viewers at home",
+        "answ": "imagine how frustrating it could be for me"
+    },
+    {
+        "info": {"ts": "202611272120"},
+        "date": "11.27.26 9:20 pm",
+        "ques": "I think about the future after listening to \"in the future\", is that normal?",
+        "answ": "i can see why it would happen"
+    },
+    {
+        "info": {"ts": "202611272202"},
+        "date": "11.27.26 10:02 pm",
+        "ques": "even though everything in my life so far has actually worked out for the best, i'm scared for this part of my life to end because for the first time i truly don't know what comes next and i'm not sure how to love and appreciate that void for what it is.",
+        "answ": "the upcoming time is a time you will look back on with fondness. ever wondered what it's like to actually live through one of those times, in the present?"
+    },
+    {
+        "info": {"ts": "202611272217"},
+        "date": "11.27.26 10:17 pm",
+        "ques": "is the new vid sort of an autobiography?",
+        "answ": "in some ways it represents how my life goes, because i made up everything everyone does and thinks, so it certainly illustrates how i think"
+    },
+    {
+        "info": {"ts": "202611272259"},
+        "date": "11.27.26 10:59 pm",
+        "ques": "which is the better pun, as or but?",
+        "answ": "they're both pretty good. maybe switch back and forth to keep it interesting"
+    },
+    {
+        "info": {"ts": "202611280013"},
+        "date": "11.28.26 12:13 am",
+        "ques": "Thoughts on using MIDI instruments vs recording real instruments for an artist producing his music?",
+        "answ": "best results will come from whichever one excites you more"
+    },
+    {
+        "info": {"ts": "202611280117"},
+        "date": "11.28.26 1:17 am",
+        "ques": "i feel like the way i deal with stress is just... not thinking about the source of the stress. this can not be healthy. do you have any advice/better ways?",
+        "answ": "it seems like you already sketched out a better way. 'think about the source of the stress'. understand it, like it's your baby"
+    },
+    {
+        "info": {"ts": "202611280141"},
+        "date": "11.28.26 1:41 am",
+        "ques": "why do we need to be sad sometimes",
+        "answ": "have you ever tried to draw a hill"
+    },
+    {
+        "info": {"ts": "202611280212a"},
+        "date": "11.28.26 2:12 am",
+        "ques": "Is there any particular reason why you rarely revisit your old works?",
+        "answ": "it would be nice if i had infinite time to visit infinite works infinite number of times. that would be pretty chill actually"
+    },
+    {
+        "info": {"ts": "202611280212b"},
+        "date": "11.28.26 2:12 am",
+        "ques": "You know, I'm religious, I believe in an afterlife and a heaven (Note: interpretations of heaven vary.). I feel our ancestors and descendants likely watch and care for us. Sometimes there are songs that just feel like they have messages that come from beyond in a way. Sometimes they feel like they could be what the spirits/souls of heaven would say to us if they could. Then I wonder what heaven even sounds like. Presuming our ancestors are involved, at least engaged, in our lives, I can't help but imaging them cheering us on, mourning with our losses, sending warnings and directions, etc. I struggle to imagine the incomprehensibly overwhelming love and concern that would come from hearing billions and billions of our fellow souls. There isn't a big or grand enough word for it methinks. Anyway: What do you think one would hear if they could 'hear' heaven? (Or, alternatively, what do you feel a heaven would/should sound like to you?)",
+        "answ": "it can sound like any kind of thing. there's no limit to what it can sound like"
+    },
+    {
+        "info": {"ts": "202611280434"},
+        "date": "11.28.26 4:34 am",
+        "ques": "What color is the number 4?",
+        "answ": "it can be any color"
+    },
+    {
+        "info": {"ts": "202611280745"},
+        "date": "11.28.26 7:45 am",
+        "ques": "mr bill would u rather have 1 or 2 apples? red ones to be specific",
+        "answ": "1"
+    },
+    {
+        "info": {"ts": "202611280903"},
+        "date": "11.28.26 9:03 am",
+        "ques": "does it need to make sense? and why am i scared to think it does.",
+        "answ": "unlimited amounts of sense can be made. sometimes it's overwhelming just to think about how that could even be possible"
+    },
+    {
+        "info": {"ts": "202611280949"},
+        "date": "11.28.26 9:49 am",
+        "ques": "I'm scared. When I wrote a short story, a little later in life I noticed a detail in the story manifested in my life - and my life hadn't exactly gone in the direction I wanted it to go. But I want to write stories and make art with freedom - but I'm worried now that if I write about bad things, then bad things will happen in my life, and manifest in the world - which feels unfair, how am I supposed to have fun and feel satisfied making art or creative projects if all I'm supposed to do is affirm good things and manifest good things? I'm confused. It's a law of attraction question. Please answer, this is important to me to get your input on this",
+        "answ": "do some tests. write about a variety of medium/good things and see if any of those happen"
+    },
+    {
+        "info": {"ts": "202611281052"},
+        "date": "11.28.26 10:52 am",
+        "ques": "<a href=\"https://billwurtz.com/questions/q.php?date=202606251318\">6.25.26 1:18 pm</a> how do i: reconcile with a rabbit about his living situation (question 2) how do i: get out of the lobster section (question 3) have you considered hiding in the basement Was this a reference??",
+        "answ": "absolutely"
+    },
+    {
+        "info": {"ts": "202611281131"},
+        "date": "11.28.26 11:31 am",
+        "ques": "what would depressed popcorn taste like",
+        "answ": "unpopped"
+    },
+    {
+        "info": {"ts": "202611281314"},
+        "date": "11.28.26 1:14 pm",
+        "ques": "When someone writes down a question here that's just a lyric from one of your songs, and you answer something along the lines of \"thank you for referencing that lyric\", how sarcastic are you being, on a scale of, like, 1 to 40?",
+        "answ": "about 2.3"
+    },
+    {
+        "info": {"ts": "202611281543"},
+        "date": "11.28.26 3:43 pm",
+        "ques": "Do *redacted* and shelby hide in the basement because of the plethora of infinity buses?",
+        "answ": "the cinematography would suggest there is some kind of connection there"
+    },
+    {
+        "info": {"ts": "202611281628"},
+        "date": "11.28.26 4:28 pm",
+        "ques": "The heir to the Happy's pizza fortune is named Smile Happy, isn't that just delightful?",
+        "answ": "i wonder if they will still have happy accountants"
+    },
+    {
+        "info": {"ts": "202611281729"},
+        "date": "11.28.26 5:29 pm",
+        "ques": "Have you ever written a book?",
+        "answ": "i've written other things you can read"
+    },
+    {
+        "info": {"ts": "202611281804"},
+        "date": "11.28.26 6:04 pm",
+        "ques": "When you produce the instrumentals for your songs, do you record with the lyrics in mind? Or do you listen to the overall sound and play things that sound good, but don't necessarily have the lyrics in the front of your mind? (Feel free to pick another answer too)",
+        "answ": "the lyrics are vital to the music, and the music is vital to the lyrics"
+    },
+    {
+        "info": {"ts": "202611281833"},
+        "date": "11.28.26 6:33 pm",
+        "ques": "did the friends from \"hi\" ever got out of the basement?",
+        "answ": "not at the end of the video. they are out of the basement in the beginning of the video"
+    },
+    {
+        "info": {"ts": "202611281843"},
+        "date": "11.28.26 6:43 pm",
+        "ques": "are you aware that you misspelled \"unobstructed\" in your answer to the question asked on the 27th of November in 2026 at precisely 5:40 pm",
+        "answ": "oh thank goodness i'm human. so hard to tell these days"
+    },
+    {
+        "info": {"ts": "202611281849"},
+        "date": "11.28.26 6:49 pm",
+        "ques": "Do you think our universe itself is inside a black hole?",
+        "answ": "hard to believe that any of our earthly words for spatial orientation here would even be able to glimpse a description of blackhole mechanics"
+    },
+    {
+        "info": {"ts": "202611281934"},
+        "date": "11.28.26 7:34 pm",
+        "ques": "is there anything you want to do musically in a future song that you've never done before and if so what is it",
+        "answ": "maybe spoil the surprise"
+    },
+    {
+        "info": {"ts": "202611282033"},
+        "date": "11.28.26 8:33 pm",
+        "ques": "can i ask a question?",
+        "answ": "i dare you to try"
+    },
+    {
+        "info": {"ts": "202611282047"},
+        "date": "11.28.26 8:47 pm",
+        "ques": "Would you live in the world you created?",
+        "answ": "might want to find out who else there is"
+    },
+    {
+        "info": {"ts": "202611282048"},
+        "date": "11.28.26 8:48 pm",
+        "ques": "the song you're working on now, would you describe it as more bouba or more kiki?",
+        "answ": "middle of the road"
+    },
+    {
+        "info": {"ts": "202611282134"},
+        "date": "11.28.26 9:34 pm",
+        "ques": "if you had access to infinite things, how would you choose which things to access? a randomizer would just result in noise. the only thing i can think of is a search engine, but if these infinite things are random, then finding a particular thing would require knowing every detail about it. but that would just be the same as creating the whole thing from scratch. would it be fair to say that access to infinite things would look a lot like access to zero things?",
+        "answ": "it would resemble the ability to create anything"
+    },
+    {
+        "info": {"ts": "202611282201"},
+        "date": "11.28.26 10:01 pm",
+        "ques": "where's the infinity bus ACTUALLY take you to?",
+        "answ": "some things are better left to the imagination"
+    },
+    {
+        "info": {"ts": "202611282329"},
+        "date": "11.28.26 11:29 pm",
+        "ques": "Is it important to know the lyrics of a song if you're playing an instrumental version",
+        "answ": "it will unlock a lot more genuine feeling for it, when you play. you'll know what the melody is saying"
+    },
+    {
+        "info": {"ts": "202611282338"},
+        "date": "11.28.26 11:38 pm",
+        "ques": "What is you're favorite song you've made?",
+        "answ": "i would prefer to make a new one to be my favorite"
+    },
+    {
+        "info": {"ts": "202611282359"},
+        "date": "11.28.26 11:59 pm",
+        "ques": "is it usual for your viewers to experience intense dissatisfaction with your videos yet also be addicted to them? (asking for a friend)",
+        "answ": "i don't see why not"
+    },
+    {
+        "info": {"ts": "202611290014"},
+        "date": "11.29.26 12:14 am",
+        "ques": "What is humiliation, mockery, being laughed at, etc.. what is the meaning of it, and why does it hurt. Thanks",
+        "answ": "it probably makes us fear that we are falling out of favor with other people. to a certain extent our general survival can sometimes depend greatly on whether or not we are accepted and supported by others"
+    },
+    {
+        "info": {"ts": "202611290121"},
+        "date": "11.29.26 1:21 am",
+        "ques": "why does music sound so much better the second time around? the first time i heard abbey road i thought all the songs on it were sooo boring. now i think theyre all brilliant. i dont even have to remember how a song goes for this to happen, itll just sound like a good song and ill wonder what i heard the first time.",
+        "answ": "no one knows exactly how this works"
+    },
+    {
+        "info": {"ts": "202611290233"},
+        "date": "11.29.26 2:33 am",
+        "ques": "Hi, this is a qUeStIoN. Now you gotta give me an aNsWeR",
+        "answ": "ok here it is"
+    },
+    {
+        "info": {"ts": "202611290341"},
+        "date": "11.29.26 3:41 am",
+        "ques": "do you ever listen back to earlier drafts of songs you've written (like a draft before you completely redid a section or something) and miss the old version a bit? like, you know the final version is better and youre happy you changed it, but do you ever feel like those old drafts sometimes just have a charm to them?",
+        "answ": "usually if i listen to the writing demo of a song after the final version is finished, i usually notice at least one small thing in the demo that i forgot to do in the final"
+    },
+    {
+        "info": {"ts": "202611290554"},
+        "date": "11.29.26 5:54 am",
+        "ques": "if there was a machine that instantly made anything you wanted with all of your intentions and specifications included would you use it? do you think it would be a Good thing or a Not as good thing",
+        "answ": "those 'intentions and specifications' change constnatly in realtime. so if the thing really works as well as advertised, it should be fully playable like an instrument"
+    },
+    {
+        "info": {"ts": "202611290924"},
+        "date": "11.29.26 9:24 am",
+        "ques": "Do you think dark energy is constant or an evolving field over time?",
+        "answ": "seems like something that would change"
+    },
+    {
+        "info": {"ts": "202611290932"},
+        "date": "11.29.26 9:32 am",
+        "ques": "i like making art and would love to share it to other people, but i'm so scared of putting something so honest out into the outside world. do you have any advice?",
+        "answ": "honest art is craved now by the world more than ever before"
+    },
+    {
+        "info": {"ts": "202611290952"},
+        "date": "11.29.26 9:52 am",
+        "ques": "I've seen lots of questions asked about the infinity bus, but I also feel like anyone who has spent a decent amount of time on this page would know exactly what it meant, and the first time I saw it I was actually surprised that you put in such a clear reference. Did you intend for the infinity bus to seem mysterious?",
+        "answ": "writing fictional/fantasy scenarios where absolutely anything can happen, is a mysterious activity for sure. nothing i can do about that. The only way i know if i've got something good is if i just really like it. in general, i've noticed, the things that seem to work, in art, music, the movies, etc, are things that are at a sweet spot between familiar and mysterious"
+    },
+    {
+        "info": {"ts": "202611291109"},
+        "date": "11.29.26 11:09 am",
+        "ques": "is \"out to lunch\" a reference to at the Airport Terminal?",
+        "answ": "no"
+    },
+    {
+        "info": {"ts": "202611291114"},
+        "date": "11.29.26 11:14 am",
+        "ques": "Does it particularly annoy you when people like. Kind of phrase their question in a way that makes it seem like they're trying to adopt your way of typing? Or maybe sort of pandering to you in a way?",
+        "answ": "the classic question format i've always had a grudge against, certainly, would be the \"does it annoy you\" format. journalists have been doing that for generations and it's just not nice. they're just fishing for negativity"
+    },
+    {
+        "info": {"ts": "202611291322"},
+        "date": "11.29.26 1:22 pm",
+        "ques": "Do u prefer movies or tv shows?",
+        "answ": "it's not clear exactly what the differences between them claim to be"
+    },
+    {
+        "info": {"ts": "202611291409"},
+        "date": "11.29.26 2:09 pm",
+        "ques": "how do i write a story",
+        "answ": "that is not possible, which is exactly what makes it so much fun"
+    },
+    {
+        "info": {"ts": "202611291430"},
+        "date": "11.29.26 2:30 pm",
+        "ques": "do you think there is any merit that goes towards writing a song that you don't believe is better than one you've made before, or should you always strive to outdo yourself",
+        "answ": "there's no way to measure how good a song is. but one of the important things that makes a song good is that it sounds fresh and different from what came before. so in a certain sense, a certain amount of freshness is always necessary over time"
+    },
+    {
+        "info": {"ts": "202611291907"},
+        "date": "11.29.26 7:07 pm",
+        "ques": "What adjectives would you use to replace \"sharp\" and \"flat\" in musical notation?",
+        "answ": "how about \"great\", for both"
+    },
+    {
+        "info": {"ts": "202611291942"},
+        "date": "11.29.26 7:42 pm",
+        "ques": "I'm sick what should I do :(",
+        "answ": "plan what you are looking forward to doing when you are not sick"
+    },
+    {
+        "info": {"ts": "202611292110"},
+        "date": "11.29.26 9:10 pm",
+        "ques": "which character from your videos do you think would be the least heterosexual?",
+        "answ": "some things are better left to the imagination"
+    },
+    {
+        "info": {"ts": "202611292127"},
+        "date": "11.29.26 9:27 pm",
+        "ques": "i have been wondering, what exactly is a question?",
+        "answ": "a request for specific information"
+    },
+    {
+        "info": {"ts": "202611292131"},
+        "date": "11.29.26 9:31 pm",
+        "ques": "what would you do if life gave you lemons?",
+        "answ": "i would give them to someone else who likes lemons more than me"
+    },
+    {
+        "info": {"ts": "202611292209"},
+        "date": "11.29.26 10:09 pm",
+        "ques": "is journaling a good thing",
+        "answ": "it can be insanely useful, but only if you enjoy it"
+    },
+    {
+        "info": {"ts": "202611292300"},
+        "date": "11.29.26 11:00 pm",
+        "ques": "Isn't it so great that the verb for instrument use is \"play\"!!!!! Wow!",
+        "answ": "it's a useful reminder"
+    },
+    {
+        "info": {"ts": "202611300016"},
+        "date": "11.30.26 12:16 am",
+        "ques": "what are your thoughts on there being so many different religions and beliefs, if that's not too personal of a topic, or something?",
+        "answ": "surely you've seen those optical illusions which look like one thing or another thing depending on which way you see it"
+    },
+    {
+        "info": {"ts": "202611300104"},
+        "date": "11.30.26 1:04 am",
+        "ques": "Do your most interesting musical ideas come at odd hours?",
+        "answ": "i don't know exactly when that would be, but it's not when i expect"
+    },
+    {
+        "info": {"ts": "202611300225"},
+        "date": "11.30.26 2:25 am",
+        "ques": "i give myself so much grief when trying to write lyrics. deliberating for hours over the right words and whether they fit with the melody i've written. or just thinking i sound stupid. any advice?",
+        "answ": "basically just keep playing around until you think it's awesome. but the twist is, the only time you really find out how it really sounds is when you hear it fresh, not having just heard it a million times"
+    },
+    {
+        "info": {"ts": "202611300238"},
+        "date": "11.30.26 2:38 am",
+        "ques": "\"Small talk\" just feels like a game of reaching out at different topics in search of something actually worth talking about. Am i doing something wrong?",
+        "answ": "probably not"
+    },
+    {
+        "info": {"ts": "202611300302"},
+        "date": "11.30.26 3:02 am",
+        "ques": "On a scale of 1-10, what is your favorite soup of the rainbow, specifically in alphabetical numeral order? thanks in advance for your answer, (on a more serious note, thank you, for your music, it's helped me a lot, in unexpected ways.)",
+        "answ": "you just got me a raise at my job where i work for myself doing what i wish i could do"
+    },
+    {
+        "info": {"ts": "202611300303"},
+        "date": "11.30.26 3:03 am",
+        "ques": "how do i get myself to do something even though i have told myself many a times to do said thing and each time im like yeah i should and then i dont",
+        "answ": "there are 2 versions of you in this story, because you say you 'told yourself' to do something. version A is the version who wrote the question, the one who wants the thing to be done, and the one who told the other version of you (version B) to do the thing. person B of course probably doesnt understand the thing because they dont really understand why person A wants it. sometimes if you want something done you gotta do it yourself. so instead of telling your other self (who doesnt really understand) to do it, you might as well just have your original self (person A, the person who wrote this question, the person who wants the thing) be the one who does it. they are the only one who knows how, or even understands what it's all about"
+    },
+    {
+        "info": {"ts": "202611300842"},
+        "date": "11.30.26 8:42 am",
+        "ques": "how do you prevent knowing that people will see what you make from causing you to make things differently?",
+        "answ": "all it takes is a couple of times accidentally doing that, to realize that it doesnt work"
+    },
+    {
+        "info": {"ts": "202611300904"},
+        "date": "11.30.26 9:04 am",
+        "ques": "why do you think nihilism/pessimism is seen as the \"truth\" or \"realism\" or \"reality\" by those who hold those views?",
+        "answ": "anyone always has a tendency to believe what they think is true. that's why you think it"
+    },
+    {
+        "info": {"ts": "202611301100"},
+        "date": "11.30.26 11:00 am",
+        "ques": "What is the funniest color?",
+        "answ": "gray"
+    },
+    {
+        "info": {"ts": "202611301133"},
+        "date": "11.30.26 11:33 am",
+        "ques": "any tips on how to make cooler original chord progressions that sound good? everything i make sounds samey",
+        "answ": "time to see what's going on with the melody and words. To put it in terms of planning to give a lecture: when planning a spectacular lecture, while it may be important to pay attention to the color of your clothes, that will only get you so far and at some point you have to start thinking about the words you will actually be saying"
+    },
+    {
+        "info": {"ts": "202611301155"},
+        "date": "11.30.26 11:55 am",
+        "ques": "I had a question I wanted to ask you and was wondering if there was a place where I could submit that question so that you could answer it",
+        "answ": "what kind of place do you think this is"
+    },
+    {
+        "info": {"ts": "202611301157"},
+        "date": "11.30.26 11:57 am",
+        "ques": "If you made a new song that was your favourite, what would your second favourite song you've made be?",
+        "answ": "once i've finished a song i no longer need to worship it on that kind of pedestal. it would be the next one that i need to put all my faith in"
+    },
+    {
+        "info": {"ts": "202611301237"},
+        "date": "11.30.26 12:37 pm",
+        "ques": "how did you become such a genius?",
+        "answ": "this can be a side effect of being stupid. being stupid, also, of course, can be a side effect of being a genius"
+    },
+    {
+        "info": {"ts": "202611301329"},
+        "date": "11.30.26 1:29 pm",
+        "ques": "Do you think you'd know if you were crazy?",
+        "answ": "yes and no"
+    },
+    {
+        "info": {"ts": "202611301411"},
+        "date": "11.30.26 2:11 pm",
+        "ques": "do you think trying to play someone else's song by ear valuable in learning to play an instrument?",
+        "answ": "sure, that's probably one of the main things you do in the course of getting to know your instrument, and getting to know how music happens, at least how it's happened before"
+    },
+    {
+        "info": {"ts": "202611301426"},
+        "date": "11.30.26 2:26 pm",
+        "ques": "Should people argue about which varieties of English to use in situations, or do you think it would be better to just accept that different people spell things differently? Is there a way to make everyone happy about this? (This may also apply to date formats and metric vs imperial)",
+        "answ": "sometimes it seems like a miracle that we can even communicate at all"
+    },
+    {
+        "info": {"ts": "202611301457"},
+        "date": "11.30.26 2:57 pm",
+        "ques": "what is your favorite song",
+        "answ": "for any song to seem any good, for me, it has to at least be good enough to feel like my favorite in that moment"
+    },
+    {
+        "info": {"ts": "202611301501"},
+        "date": "11.30.26 3:01 pm",
+        "ques": "Do you know any strangers?",
+        "answ": "i was going to say yes but now that i think about it no"
+    },
+    {
+        "info": {"ts": "202611301504"},
+        "date": "11.30.26 3:04 pm",
+        "ques": "How do you cope with the hopelessness of it all?",
+        "answ": "let's get into specifics. what do you at least wish you could hope for"
+    },
+    {
+        "info": {"ts": "202611301514"},
+        "date": "11.30.26 3:14 pm",
+        "ques": "dear not steve, i've been thinking back to one of the answers you've given here in regards to making it obvious that what you make is not aided in any way by generative artificial intelligence by things like maintaining continuity. is the lighting part of this? i've noticed it's not ultra-realistic like genai tends to spit out, although that is kind of just your style",
+        "answ": "the reason for my lighting has nothing to do with generative ai, i've been doing it the same way since long before generative ai video was even around. back then i basically had 2 choices: the normal way, which takes like 80000 years per frame and still looks like crap, or this brand new (at the time) second way which was much quicker but doesnt actually do raytracing. i chose the quicker way because i decided i was more interested in having my videos be seen at some point rather than be still rendering after you grow old and die"
+    },
+    {
+        "info": {"ts": "202611301515"},
+        "date": "11.30.26 3:15 pm",
+        "ques": "what is the coldest place you've ever been?",
+        "answ": "northeast USA at certain very specific moments in the winter that are different every year and hard to predict more than a couple of days in advance"
+    },
+    {
+        "info": {"ts": "202611301524"},
+        "date": "11.30.26 3:24 pm",
+        "ques": "how do i know what (and also where) objects are (visually)",
+        "answ": "some kind of combination of all your senses will render you a vivid impression, with some practice"
+    },
+    {
+        "info": {"ts": "202611301636"},
+        "date": "11.30.26 4:36 pm",
+        "ques": "how to ground myself in reality",
+        "answ": "you already are, even if you don't realize"
+    },
+    {
+        "info": {"ts": "202611301743"},
+        "date": "11.30.26 5:43 pm",
+        "ques": "what are your thoughts on the College Board?",
+        "answ": "i'm not even sure if i've heard of that"
+    },
+    {
+        "info": {"ts": "202611301752"},
+        "date": "11.30.26 5:52 pm",
+        "ques": "how do you add so many sounds together without things becoming \"muddy\"? i've tried to layer and mix things but i end up losing the clarity i want.",
+        "answ": "one thing i've noticed from experience is that the low frequencies add up quicker than the higher frequencies. whenver i have a million mid-range instruments (things that play chords, etc), i have to cut down a lot of the low-end from these. There's only 2 things which are really allowed to keep their low-end in the ensemble, that would be the bass, and the kick drum. the other thing that is extremely valuable is also editing out as much as you can. when there's a crowd of stuff, it's important to challenge yourself to see how much you can remove at each individual moment"
+    },
+    {
+        "info": {"ts": "202611301830"},
+        "date": "11.30.26 6:30 pm",
+        "ques": "Wat zijn je tips voor een taal leren? (niet specifiek Nederlands, dat is al mijn moedertaal)",
+        "answ": "it's hard to justify giving you language tips, because you certainly have a higher level of total proficiency in more languages than me. at the bare minimum you are probably stronger in your second language than i am in mine"
+    },
+    {
+        "info": {"ts": "202611301857"},
+        "date": "11.30.26 6:57 pm",
+        "ques": "when shelby replies to the unnamed guy, stating quote \"i'm writing down everything that...has ever happened.\", is that a reference of the early production process of \"history of the entire world\"?",
+        "answ": "not on purpose. it could possibly be related, because i made up the characters and everything they say, so by necessity, deep down in some way they have to think like me. and \"i think i would like to attempt to tell the story of everything that ever happened\" is something i have thought before"
+    },
+    {
+        "info": {"ts": "202611302018"},
+        "date": "11.30.26 8:18 pm",
+        "ques": "is your shadow looking away from you or towards you?",
+        "answ": "both"
+    },
+    {
+        "info": {"ts": "202611302101"},
+        "date": "11.30.26 9:01 pm",
+        "ques": "do you think it is bad to watch things in 2x speed?",
+        "answ": "it can't be any worse than making something that's half the speed it should be"
+    },
+    {
+        "info": {"ts": "202611302137"},
+        "date": "11.30.26 9:37 pm",
+        "ques": "i just noticed that the checkered sphere thing is all over when the world doesnt end i feel like i didnt see it before but i feel like i also have noticed it before",
+        "answ": "ok keep me updated"
+    },
+    {
+        "info": {"ts": "202611302157"},
+        "date": "11.30.26 9:57 pm",
+        "ques": "where to go to find the answers to the things I want to know",
+        "answ": "you'd be surprised in how many directions those things are hiding"
+    },
+    {
+        "info": {"ts": "202611302323"},
+        "date": "11.30.26 11:23 pm",
+        "ques": "would you ever make an album, and if so how would you do it",
+        "answ": "i can't think of a good way to make an album. i've never liked an album. so there would be no inspiration in it for me if i were to do that"
+    },
+    {
+        "info": {"ts": "202612010013"},
+        "date": "12.1.26 12:13 am",
+        "ques": "Hi Bill. Do you think doctors need to be more creative than they are now? I mean, they have created so many creatively clever approaches to cure diseases, but they seem to be close-minded when it comes to what genuinely makes people's lives better. Also, because too much of their studies rely on memorization, I think they can be one of the worst ppl to teach stuff interestingly. they sometimes just say memorize this instead of searching for an interesting way to explain it. Can your way of explaining stuff help? Yours sincerely, a medical student :)",
+        "answ": "whenever you notice someone doing a lousy job at something, this is often an opportunity for you to come along and do it better. Sometimes it's depressing when you look around and feel like everyone else is great at everything. but this mediocrity can be an opportunity you can cherish"
+    },
+    {
+        "info": {"ts": "202612010036"},
+        "date": "12.1.26 12:36 am",
+        "ques": "I believe I remember you said once in a podcast interview that you worked on 15 videos at once. How did that go, was it a good workflow? And as probably many people are asking, when will the next videos be out?",
+        "answ": "i counted wrong, it was 11, sort of 12 if you include an extra one mostly done from before that i added. The lessons and benefits from this project continue to change and surprise me. the world has changed since i started the project. in many ways, i consider it an extremely unwise thing to do, and seemingly very poorly timed. a lot of the original reasons to do the project seem to have become useless, but meanwhile a whole new set of reasons has emerged, for why it's so important and what i've gotten from it. i expect these to perhaps even change again by the time it's done. that 'extra' 12th video is \"nametags for nameless people\", which came out first because it was pretty much made first. the first of the other 11 is a video which could only be described as \"the map and the mixtape\" or \"skateboard/shelby\" until finally i came up with a real title at the last minute"
+    },
+    {
+        "info": {"ts": "202612010215a"},
+        "date": "12.1.26 2:15 am",
+        "ques": "hello bill! how are you so good at expressing the unexpressable? is this i skill i can also learn?",
+        "answ": "sometimes i have to resort to artistic license, in order to get the job done. You can absolutely do it. but in some cases you might have to use your........... soul. if that's even possible"
+    },
+    {
+        "info": {"ts": "202612010215b"},
+        "date": "12.1.26 2:15 am",
+        "ques": "rewatched \"i'm a princess\" just now and realized that the green and blue star checkers fly into the air the moment you start talking about dreams. is this an intentional call-forward to \"more than a dream\"'s green and blue flying ring motif or was \"more than a dream\"'s motif inspired by that moment in \"i'm a princess\" or was it neither and just a coincidence",
+        "answ": "it would be impossible for me to reference 'more than a dream' from 'im a princess' because more than a dream was not written or conceived yet back then. it's also not a reference that 'more than a dream' makes of 'princess'. But it's also not a coincidence. the reason for the similarity is certainly just because it's me who made both of them, so from time to time i tend to resemble myself. nothing i can really do about that"
+    },
+    {
+        "info": {"ts": "202612010250"},
+        "date": "12.1.26 2:50 am",
+        "ques": "Do you tend to like something you make more the more that time passes since you make it? When I make something and then wait awhile, I start thinking about it less as something I made and something that was made by someone else. Like I made it but I made it in a very certain context that I was experiencing at the time, so I don't judge it for what I would do differently now. Do you experience anything similar? If you need more clarification as to what I mean I can try and explain.",
+        "answ": "depending on whether i am in a confident mood, i can think my work is the worst or the best. i don't check things out very often, but when i do at least it feels fresh. much different from when i was hearing it a million times a day while making it"
+    },
+    {
+        "info": {"ts": "202612010741"},
+        "date": "12.1.26 7:41 am",
+        "ques": "why is every house im seeing in my neighbourhood have double roofs? i also keep seeing these flashy looking buses labeled \"infinity bus\". is this normal or should i be concerned",
+        "answ": "you are pretending you are living in one of my videos, but as far as i can tell you are aware that you are doing this despite not openly admitting it to me. If you were truly unaware that you were doing this, then your question would be written in a totally different way, about totally different things"
+    },
+    {
+        "info": {"ts": "202612010903"},
+        "date": "12.1.26 9:03 am",
+        "ques": "what would your top 10 questions on this page be? in a you should look at these if you are bored cause they might make you laugh or think or just have a good time reading? i just found this and would love to see some cool stuff from over the years if you can list any :)",
+        "answ": "my favorite part about it is i never choose which ones to recommend or favor. that preserves, i believe, the unique pleasure of discovery for you"
+    },
+    {
+        "info": {"ts": "202612010924"},
+        "date": "12.1.26 9:24 am",
+        "ques": "Have you taken an IQ test? If so, what was your score?",
+        "answ": "i took it 3 times and then tried to predict what my score would be the 4th time based on the pattern of the previous scores. i predicted my 4th score would be the highest since it got higher all the other times, due to learning the questions, but to my surprise i got everything wrong the 4th time, including the prediction"
+    },
+    {
+        "info": {"ts": "202612011052"},
+        "date": "12.1.26 10:52 am",
+        "ques": "favorite shade of green?",
+        "answ": "how about..... #00FF00"
+    },
+    {
+        "info": {"ts": "202612011308a"},
+        "date": "12.1.26 1:08 pm",
+        "ques": "are there any instruments you own which haven't been used in a song yet?",
+        "answ": "yes"
+    },
+    {
+        "info": {"ts": "202612011308b"},
+        "date": "12.1.26 1:08 pm",
+        "ques": "when did you start making music",
+        "answ": "my involvement with music goes back to early childhood, around the same time i started learning to speak"
+    },
+    {
+        "info": {"ts": "202612011314"},
+        "date": "12.1.26 1:14 pm",
+        "ques": "thoughts about 4/3, 4/5 or 4/7 time signature",
+        "answ": "having a number other than a power of 2 as the bottom number, basically doesnt happen. if you imagine it could, it has no consequences for the sound of the music but the notation would be ridiculous. All the ones you listed have 4 as the top number, so they would all sound like totally normal music, but you'd have to put all kinds of extra brackets and numbers and polyrhythmic notation just to write down normal beats"
+    },
+    {
+        "info": {"ts": "202612011507"},
+        "date": "12.1.26 3:07 pm",
+        "ques": "I decided to make it snow tomorrow. Or should I make it rain? Can't decide. What do you think?",
+        "answ": "you may even change your mind again"
+    },
+    {
+        "info": {"ts": "202612011517"},
+        "date": "12.1.26 3:17 pm",
+        "ques": "what chords are the backing vocals outlining during the \"like there's somebody there\" bit at 2:18 --- it sounds like your vocals are doing a minor four thing but i can't quite tell. also i love the harmony on the \"who i'm talking to and listening to..\" :D",
+        "answ": "the hint of 4minor shows up at the end of each 4 bars. \"knows where the roads GO\", gleaming at \"YA\", and \"facTUAL\". for the line you mentioned, \"like theres somebody\" would be still part of the 1 chord which at that moment is like A over D, you'll probably have A, C#, D, E in the voices. then \"there\" is the next chord, that will be like Gadd2 or Gsus2, so you'll have notes G, A, B, D. if i recall i might have done a slide from B to A or A to B on one of the notes"
+    },
+    {
+        "info": {"ts": "202612011544"},
+        "date": "12.1.26 3:44 pm",
+        "ques": "have you ever done storytelling?",
+        "answ": "i've certainly tried"
+    },
+    {
+        "info": {"ts": "202612011639"},
+        "date": "12.1.26 4:39 pm",
+        "ques": "how do i get people to listen to my music? my whole soul and brain and heart is in this WAV file and i think my friends don't care",
+        "answ": "think bigger. your 'whole soul and brain and heart' is worth more than how 1 recording works on 1 tiny local audience who is already distracted from knowing the artist previously in a totally different context"
+    },
+    {
+        "info": {"ts": "202612011709"},
+        "date": "12.1.26 5:09 pm",
+        "ques": "what should i do if i want to do something but can't find the heart to ask it",
+        "answ": "there's a lot i don't know to this story"
+    },
+    {
+        "info": {"ts": "202612011817"},
+        "date": "12.1.26 6:17 pm",
+        "ques": "How often do you hit the dance floor?",
+        "answ": "i'd be more comfortable if i'm the one making the music"
+    },
+    {
+        "info": {"ts": "202612011930"},
+        "date": "12.1.26 7:30 pm",
+        "ques": "is it normal to have to pretend to know less about something than you actually do in conversations in order to keep them going naturally? i feel like it happens to me often enough that it must be something other people do, but it also feels wrong",
+        "answ": "it could happen, but there's got to be a better and more interesting way"
+    },
+    {
+        "info": {"ts": "202612011933"},
+        "date": "12.1.26 7:33 pm",
+        "ques": "Thoughts on lukewarm coffee?",
+        "answ": "a fair compromise"
+    },
+    {
+        "info": {"ts": "202612012031"},
+        "date": "12.1.26 8:31 pm",
+        "ques": "why do phones have cameras though..? did John Phone just feel like adding them? was it a feature request? or maybe some kind of business agreement between John Phone and Jane Camera?",
+        "answ": "about 20 years ago, it became possible for many of the most commonly used household devices, such as the phone, the camera, the computer, the television, the record player, books, and a few other things, all to be merged into 1 carryable device, for your convenience. \"are you getting it?\""
+    },
+    {
+        "info": {"ts": "202612012303"},
+        "date": "12.1.26 11:03 pm",
+        "ques": "hello bill! do you ever get tired of people using this page just to quote/reference your song lyrics to you? personally, i think it's kind of cute and charming. it just shows how people are very enthusiastic about your work and feel the need to share that fact with you. but i can also see how it'd get old after the millionth time.",
+        "answ": "the hardest questions to answer become the best, because it's a challenge. although i suspect not everyone would agree on which questions are the hardest to answer"
+    },
+    {
+        "info": {"ts": "202612020001"},
+        "date": "12.2.26 12:01 am",
+        "ques": "did you write sheet music for the drums at 3:20 in \"hi\"?",
+        "answ": "i wrote it but not on paper"
+    },
+    {
+        "info": {"ts": "202612020024"},
+        "date": "12.2.26 12:24 am",
+        "ques": "Is school a waste of time?",
+        "answ": "only if it's doing a bad job at being a school"
+    },
+    {
+        "info": {"ts": "202612020109"},
+        "date": "12.2.26 1:09 am",
+        "ques": "why am i getting the feeling that im doing something wrong",
+        "answ": "that sometimes means there is a different way you would prefer to do it, but you don't know what that is yet"
+    },
+    {
+        "info": {"ts": "202612020113"},
+        "date": "12.2.26 1:13 am",
+        "ques": "What are your thoughts on efficiency? Do you believe it is an objectively bad thing in art?",
+        "answ": "the paradox here is, when we say 'efficiency' it implies that the exact objective is known. can you run a mile efficiently, can you get this object from Here to There efficiently, etc, those objectives makes sense, but if you're doing 'art', then what exactly are you even doing? and as soon as someone knows exactly, then it's no longer art. art is the moment of searching and re-defining anew what the hell we think we're even doing"
+    },
+    {
+        "info": {"ts": "202612020135"},
+        "date": "12.2.26 1:35 am",
+        "ques": "When Do the December Questions Start?",
+        "answ": "several questions ago"
+    },
+    {
+        "info": {"ts": "202612020144"},
+        "date": "12.2.26 1:44 am",
+        "ques": "Is it bad to open the thabk you page on a regular basis? to get the same dopamine one gets from asking a question, without having to write anything",
+        "answ": "seems pretty chill"
+    },
+    {
+        "info": {"ts": "202612020238"},
+        "date": "12.2.26 2:38 am",
+        "ques": "what are some artists/songwriters you enjoy listening to?",
+        "answ": "i'm always surprised by either not liking someone i thought i did like, or liking someone i thought i didnt like. i've come to expect this, and enjoy it also"
+    },
+    {
+        "info": {"ts": "202612020249"},
+        "date": "12.2.26 2:49 am",
+        "ques": "does the other character in \"hi\" (the one who's not shelby) have a name? I see some people referring to them as \"the unnamed guy,\" but it would be nice if they got a name too. for peace of mind",
+        "answ": "i sometimes call it character 1. shelby's notes mention \"not-shelby person\". when i'm working on a video, when i select a character or parts of a character i use a 4-digit suffix to identify each character, with the first character being '0000'. Then there is also a timestamp id of each person, which for that person would be 'person20240128031057'"
+    },
+    {
+        "info": {"ts": "202612020302"},
+        "date": "12.2.26 3:02 am",
+        "ques": "What are you opinions on Comic Sans",
+        "answ": "wise beyond its years. a useful metaphor for more different things than anyone could have realized at the time"
     }
 ]
