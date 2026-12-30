@@ -299,6 +299,7 @@ const QueryCompiler = {
         const opStack = [];
         const precedence = { "OR": 1, "XOR": 1, "AND": 2, "NOT": 3 };
         const terms = [];
+        const puncNotToRemove = /[.,!?;:\-'’]/;
 
         for (const token of normalized) {
             if (token.isTerm) {
@@ -307,7 +308,7 @@ const QueryCompiler = {
                     exact: token.quoted,
                     clean: TextNormalizer.clean(token.value),
                     lower: token.value.toLowerCase().replace(/\s+/g, " ").trim(),
-                    hasPunc: /[.,!?;:\-]/.test(token.value)
+                    hasPunc: puncNotToRemove.test(token.value)
                 };
                 terms.push(termObj);
                 postfix.push({ type: "TERM", termIndex: terms.length - 1 });
